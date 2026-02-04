@@ -1,29 +1,30 @@
-// const { getPokemonName } = require("./getPokemonName");
 
-// Method 1 for importing and using stuff from packages and files 
-// const pokemon = require("pokemon");
-// pokemon.random()
+const {app} = require("./server.js");
 
-// Method 2 for importing and using stuff from packages and files
-// This is object destructuring! 
-// const {random} = require("pokemon");
-// Alias is preferred when importing generic-sounding things!
-const {random: pokemonRandom} = require("pokemon");
-console.log(pokemonRandom());
+// Grab the port value from the environment
+const PORT = process.env.PORT || 3000;
 
-console.log("Hello, world!");
+// // set up and configure the server 
+// const express = require('express')
+// const app = express()
+// const port = 3000
 
-// console.log(pokemon.random());
+// // configure and mount any routes/controllers on to the server 
+// // app.verb(path, callback);
+// app.get('/', (req, res) => {
+// 	// Sends a string: 
+// 	// res.send('Hello World!')
+// 	// Sends a string that looks like JSON:
+// 	// res.send({message:"Hello, world!"});
+// 	// Guaranteed to send JSON as the response body:
+// 	res.json({message:"Hello, world!"});
+// })
 
-// Import a function and run it
-
-// async function app(){
-// 	let pokemonName = await getPokemonName();
-// 	console.log(getPokemonName);
-// 	console.log(await getPokemonName());
-// 	console.log(pokemonName);
-// }
-
-// app();
-
-
+// index.js should just have the import of the "app" variable and
+// enough code to run app.listen() 
+// this file specifically just starts the server!!!
+// boot up / start the server to listen for web traffic 
+app.listen(PORT, () => {
+	// callback to confirm that the server is now running and active 
+	console.log(`Example app listening on port http://localhost:${PORT}`)
+})

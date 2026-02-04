@@ -20,6 +20,7 @@
   },
   "homepage": "https://github.com/AlexStormwood/jan25-t2w03-nodejs-expressjs#readme",
   "dependencies": {
+    "express": "^5.2.1",
     "pokemon": "^3.3.0"
   }
 }
