@@ -10,7 +10,13 @@ const app = express();
 app.get("/", (request, response) => {
 	
 	response.json({
-		message: "Hello world! This project is nice and organised!"
+		message: "Hello world! This project is nice and organised! Tada!"
+	});
+});
+
+app.post("/", (request, response) => {
+	response.json({
+		message: "Received a POST request!!!"
 	});
 });
 
